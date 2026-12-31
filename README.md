@@ -122,3 +122,7 @@ No screenshot has been committed yet. To add a real screenshot, run the dashboar
 ## Git and local files
 
 `.gitignore` excludes virtual environments, Python and pytest caches, environment-variable files, Streamlit secrets, common credential files, and SQLite databases including journal, WAL, and shared-memory files. Keep local credentials and weather database files out of commits.
+
+## Dashboard Preview
+
+![Weather Dashboard](images/weather-dashboard.png)
